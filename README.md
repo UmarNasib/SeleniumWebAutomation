@@ -1,5 +1,3 @@
----
-
 # Selenium Test Automation Framework
 
 A robust, generic, and reusable Selenium WebDriver framework designed for scalability and ease of use. This project implements the **Page Object Model (POM)** pattern and supports data-driven testing using TestNG and CSV files.
